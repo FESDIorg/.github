@@ -9,3 +9,5 @@ The [Foundation for the Economic Study of Disruptive Innovation](https://fesdi.o
 * How can Europe develop more of the digital technologies it relies on?
 
 [Read our publications](https://fesdi.org/articles) · [Contact us](https://fesdi.org/contact) · [LinkedIn](https://www.linkedin.com/company/fesdi/)
+
+[![Donate to FESDI](https://img.shields.io/badge/Donate-Support%20FESDI-blue?style=for-the-badge)](https://fesdi.org/donate)
